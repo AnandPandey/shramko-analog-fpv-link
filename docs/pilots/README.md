@@ -2,7 +2,7 @@
 
 Plain-language pages for pilots who fly analog FPV on DJI Goggles 3 and do not write software.
 
-**Read first:** [Prepare your drone](PREPARE-YOUR-DRONE.md). It is the page that says what to set before you start: the camera on NTSC and the video transmitter on its lowest power.
+**Read first:** [Prepare your drone](PREPARE-YOUR-DRONE.md). It is the page that says what to set before you start: the camera on NTSC and, for bench tests, the video transmitter on its lowest power.
 
 ## Pages
 
@@ -14,4 +14,4 @@ Plain-language pages for pilots who fly analog FPV on DJI Goggles 3 and do not w
 
 ## Translations
 
-[i18n/](i18n/) currently has: `PREPARE-YOUR-DRONE.pl.md` (Polish).
+[i18n/](i18n/) currently has: `HOW-IT-WORKS.hi.md` (Hindi), `HOW-IT-WORKS.zh.md` (Simplified Chinese) and `PREPARE-YOUR-DRONE.pl.md` (Polish).
